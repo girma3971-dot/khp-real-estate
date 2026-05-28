@@ -166,14 +166,14 @@ export default function PropertyDetails() {
               
               <div className="space-y-4">
                 <a 
-                  href={`tel:+256701317009`}
+                  href={`tel:+256749445501`}
                   className="w-full bg-[var(--color-primary)] text-white h-12 rounded flex items-center justify-center gap-2 text-sm font-bold uppercase tracking-wide hover:bg-[var(--color-primary-light)] transition-colors"
                 >
                   <Phone className="w-4 h-4" />
                   Call Agent
                 </a>
                 <a 
-                  href={`https://wa.me/256701317009?text=${whatsappMessage}`}
+                  href={`https://wa.me/256749445501?text=${whatsappMessage}`}
                   target="_blank" rel="noopener noreferrer"
                   className="w-full bg-[#25D366] text-white h-12 rounded flex items-center justify-center gap-2 text-sm font-bold uppercase tracking-wide hover:bg-[#20bd5a] transition-colors"
                 >

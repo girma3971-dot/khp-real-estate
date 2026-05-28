@@ -56,7 +56,7 @@ export default function Contact() {
                 </div>
                 <div className="ml-5 text-slate-700">
                   <p className="font-bold text-[var(--color-primary)] mb-1 uppercase tracking-wider text-sm">Phone</p>
-                  <a href="tel:+256701317009" className="hover:text-[var(--color-accent)] transition-colors">+256 701 317 009</a>
+                  <a href="tel:+256749445501" className="hover:text-[var(--color-accent)] transition-colors">+256 749 445 501</a>
                 </div>
               </div>
               

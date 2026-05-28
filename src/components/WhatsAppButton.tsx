@@ -14,7 +14,7 @@ export default function WhatsAppButton() {
     };
   }, []);
 
-  const phoneNumber = "256701317009";
+  const phoneNumber = "256749445501";
   const message = encodeURIComponent("Hello KHP Estates, I'm interested in your properties / services!");
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${message}`;
 

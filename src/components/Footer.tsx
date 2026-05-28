@@ -51,7 +51,7 @@ export default function Footer() {
             <h3 className="text-[var(--color-primary)] font-bold mb-6 uppercase tracking-wider text-sm">Contact Us</h3>
             <ul className="space-y-3 text-sm text-slate-600">
               <li className="flex items-center gap-2"><MapPin className="w-4 h-4 text-[var(--color-accent)]" /> Entebbe Road, Kampala</li>
-              <li className="flex items-center gap-2"><Phone className="w-4 h-4 text-[var(--color-accent)]" /> <a href="tel:+256701317009" className="hover:text-[var(--color-primary)] transition-colors">0701 317 009</a></li>
+              <li className="flex items-center gap-2"><Phone className="w-4 h-4 text-[var(--color-accent)]" /> <a href="tel:+256749445501" className="hover:text-[var(--color-primary)] transition-colors">0749 445 501</a></li>
               <li className="flex items-center gap-2"><Mail className="w-4 h-4 text-[var(--color-accent)]" /> <a href="mailto:info@khppropertymanagement.com" className="hover:text-[var(--color-primary)] transition-colors">info@khppropertymanagement.com</a></li>
             </ul>
             <div className="mt-6">
