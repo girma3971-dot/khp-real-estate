@@ -25,7 +25,7 @@ export default function Navbar() {
         <div className="flex justify-between h-20 items-center bg-white/60 backdrop-blur-xl border border-white/60 shadow-[0_8px_32px_rgba(0,0,0,0.1)] rounded-2xl px-4 md:px-8">
           <div className="flex items-center gap-2">
             <Link to="/" className="flex items-center gap-2 md:gap-3 group py-2" onClick={() => setIsOpen(false)}>
-              <img src="/logo.png" alt="KHP Property Management" className="h-10 md:h-12 lg:h-16 w-auto object-contain" />
+              <img src="./logo.png" alt="KHP Property Management" className="h-10 md:h-12 lg:h-16 w-auto object-contain" />
               <div className="flex flex-col">
                 <span className="font-bold text-[var(--color-primary)] text-sm md:text-sm lg:text-base leading-tight uppercase tracking-wider">KHP Estates</span>
                 <span className="text-[9px] sm:text-[10px] lg:text-xs text-slate-500 font-medium">And Property Management Ltd.</span>

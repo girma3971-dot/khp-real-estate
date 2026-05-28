@@ -38,7 +38,7 @@ export default function AdminLayout() {
       <aside className="w-64 bg-slate-900 text-white flex flex-col hidden md:flex fixed inset-y-0 z-10">
         <div className="p-6">
           <Link to="/" className="flex w-full items-center justify-center group mb-8 bg-white/5 py-4 rounded-xl backdrop-blur-sm border border-white/10 hover:bg-white/10 transition-colors">
-            <img src="/logo.png" alt="KHP Property Management" className="h-24 w-auto object-contain drop-shadow-md" />
+            <img src="./logo.png" alt="KHP Property Management" className="h-24 w-auto object-contain drop-shadow-md" />
           </Link>
         </div>
 

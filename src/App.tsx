@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { PropertyProvider } from './context/PropertyContext';
 import { AuthProvider } from './context/AuthContext';
 import { MessageProvider } from './context/MessageContext';
@@ -20,6 +20,7 @@ import PropertyDetails from './pages/public/PropertyDetails';
 import Services from './pages/public/Services';
 import About from './pages/public/About';
 import Contact from './pages/public/Contact';
+import NotFound from './pages/public/NotFound';
 
 // Admin Pages
 import Login from './pages/admin/Login';
@@ -33,7 +34,7 @@ export default function App() {
     <AuthProvider>
       <PropertyProvider>
         <MessageProvider>
-          <BrowserRouter>
+          <HashRouter>
             <Routes>
               {/* Public Marketing Domain */}
               <Route path="/" element={<PublicLayout />}>
@@ -61,9 +62,11 @@ export default function App() {
               </Route>
 
               {/* Fallback */}
-              <Route path="*" element={<Navigate to="/" replace />} />
+              <Route path="*" element={<PublicLayout />}>
+                <Route index element={<NotFound />} />
+              </Route>
             </Routes>
-          </BrowserRouter>
+          </HashRouter>
         </MessageProvider>
       </PropertyProvider>
     </AuthProvider>

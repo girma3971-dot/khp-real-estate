@@ -11,7 +11,7 @@ export default function Footer() {
           {/* Col 1 */}
           <div className="space-y-4">
             <Link to="/" className="inline-flex items-center gap-3 group bg-white p-3 rounded-xl shadow-sm border border-slate-100 hover:border-slate-200 transition-colors">
-              <img src="/logo.png" alt="KHP Property Management" className="h-16 w-auto object-contain" />
+              <img src="./logo.png" alt="KHP Property Management" className="h-16 w-auto object-contain" />
               <div className="flex flex-col text-left">
                 <span className="font-bold text-[var(--color-primary)] text-lg leading-tight uppercase tracking-widest">KHP Estates</span>
                 <span className="text-[10px] text-slate-500 font-medium">And Property Management Ltd.</span>

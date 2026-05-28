@@ -31,7 +31,7 @@ export default function Home() {
       {/* Cinematic Hero Section */}
       <section 
         className="relative h-[65vh] min-h-[500px] w-full flex flex-col items-center justify-center pt-16"
-        style={{ background: `linear-gradient(to bottom, rgba(10,25,47,0.2), rgba(15,23,42,0.6)), url('/hero.jpg') center/cover` }}
+        style={{ background: `linear-gradient(to bottom, rgba(10,25,47,0.2), rgba(15,23,42,0.6)), url('./hero.jpg') center/cover` }}
       >
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto w-full">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 leading-tight drop-shadow-md">
